@@ -1,0 +1,15 @@
+t=  0.0 DISPATCH Alpha -> Labs via Base > Admin > Clinic > Labs
+t=  0.0 DISPATCH Bravo -> Library via Base > Admin > Library
+t=  0.0 DISPATCH Charlie -> Clinic via Base > Admin > Clinic
+t=  4.4 Charlie: picked up 2 at Clinic
+t=  5.4 Bravo: picked up 4 at Library
+t=  6.8 Alpha: picked up 5 at Labs
+t= 13.6 DISPATCH Alpha -> Hostel via Base > Admin > Clinic > Labs > Hostel
+t= 13.6 DISPATCH Bravo -> Cafe via Base > Gate > Ground > Cafe
+t= 17.6 Bravo: Ground-Cafe is BLOCKED, replanning
+t= 20.6 Bravo: Gate-Library is BLOCKED, replanning
+t= 22.4 Alpha: picked up 4 at Hostel
+t= 29.0 Bravo: Library-Cafe is BLOCKED, replanning
+t= 30.0 Bravo: Library-Labs is BLOCKED, replanning
+t= 42.6 Bravo: picked up 3 at Cafe
+Rescued 18 people, finished at t=53.6 min

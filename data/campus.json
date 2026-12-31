@@ -1,0 +1,5 @@
+{"note":"Synthetic campus, NOT the real UMT layout. Coordinates in metres.",
+"nodes":{"Base":[0,0],"Gate":[200,0],"Admin":[0,200],"Library":[200,200],"Cafe":[400,200],"Labs":[200,400],"Hostel":[400,400],"Ground":[400,0],"Clinic":[0,400]},
+"roads":[["Base","Gate",1.0,0.05],["Base","Admin",1.2,0.1],["Gate","Library",1.0,0.4],["Admin","Library",1.5,0.2],["Gate","Ground",1.0,0.1],["Ground","Cafe",1.3,0.15],["Library","Cafe",1.8,0.3],["Library","Labs",1.0,0.35],["Admin","Clinic",1.0,0.1],["Clinic","Labs",1.2,0.15],["Labs","Hostel",1.0,0.2],["Cafe","Hostel",1.1,0.25]],
+"teams":[{"name":"Alpha","capacity":6},{"name":"Bravo","capacity":4},{"name":"Charlie","capacity":3}],
+"incidents":[{"at":"Labs","people":5,"severity":3},{"at":"Hostel","people":4,"severity":2},{"at":"Cafe","people":3,"severity":1},{"at":"Library","people":4,"severity":3},{"at":"Clinic","people":2,"severity":2}]}
